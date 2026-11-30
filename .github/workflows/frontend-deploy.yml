@@ -1,0 +1,28 @@
+name: Frontend Deploy
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "frontend/**"
+      - "index.html"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        # Add OIDC or AWS access key step here
+
+      - name: Sync frontend to S3
+        run: |
+          aws s3 sync frontend/ s3://YOUR-BUCKET-NAME/ --delete
+          # If index.html is at repo root instead of frontend/, use aws s3 cp index.html s3://YOUR-BUCKET-NAME/index.html
+
+      - name: Invalidate CloudFront cache
+        run: |
+          aws cloudfront create-invalidation --distribution-id YOUR-DISTRIBUTION-ID --paths "/*"
