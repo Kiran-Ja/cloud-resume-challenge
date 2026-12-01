@@ -354,3 +354,28 @@ footer {
     color: #94a3b8;
     margin-top: 12px;
 }
+
+/* Professional experience */
+.experience-item {
+    margin-top: 10px;
+}
+
+.experience-item h3 {
+    color: #245580;
+    margin-bottom: 6px;
+}
+
+.experience-meta {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.experience-item ul {
+    padding-left: 22px;
+}
+
+.experience-item li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
