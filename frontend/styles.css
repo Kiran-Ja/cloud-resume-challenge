@@ -379,3 +379,26 @@ footer {
     margin-bottom: 10px;
     line-height: 1.6;
 }
+
+/* Mobile typography improvements */
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 1.9rem;
+    }
+
+    header .subtitle {
+        font-size: 1rem;
+    }
+
+    header .intro {
+        font-size: 0.95rem;
+    }
+
+    .contact-info {
+        line-height: 2;
+    }
+
+    section h2 {
+        font-size: 1.25rem;
+    }
+}
