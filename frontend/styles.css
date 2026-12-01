@@ -320,3 +320,37 @@ a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 12px 0;
+}
+
+.footer-links a {
+    color: #2875b9;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #174b7b;
+    text-decoration: underline;
+}
+
+.footer-note {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-top: 12px;
+}
