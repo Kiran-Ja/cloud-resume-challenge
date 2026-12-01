@@ -6,7 +6,10 @@ on:
       - main
     paths:
       - "frontend/**"
-      - "index.html"
+
+permissions:
+  id-token: write
+  contents: read
 
 jobs:
   deploy:
@@ -16,13 +19,15 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configure AWS credentials
-        # Add OIDC or AWS access key step here
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::883218392715:role/github-actions-frontend-deploy
+          aws-region: ap-northeast-1
 
       - name: Sync frontend to S3
         run: |
-          aws s3 sync frontend/ s3://YOUR-BUCKET-NAME/ --delete
-          # If index.html is at repo root instead of frontend/, use aws s3 cp index.html s3://YOUR-BUCKET-NAME/index.html
+          aws s3 sync frontend/ s3://crc-frontend-bucket-kiran-2026/ --delete
 
       - name: Invalidate CloudFront cache
         run: |
-          aws cloudfront create-invalidation --distribution-id YOUR-DISTRIBUTION-ID --paths "/*"
+          aws cloudfront create-invalidation --distribution-id E2CL68CZUEPMOW --paths "/*"
