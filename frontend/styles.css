@@ -74,3 +74,44 @@ ul {
 li {
     margin-bottom: 6px;
 }
+
+/* Header improvements */
+.eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #5b9bd5;
+    margin-bottom: 12px;
+}
+
+.intro {
+    max-width: 650px;
+    line-height: 1.7;
+    margin: 20px auto;
+}
+
+/* Technology tags */
+.tech-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.tech-tags span {
+    background: #e8f1fb;
+    color: #245580;
+    border: 1px solid #cbdff3;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.tech-tags span:hover {
+    background: #d3e6f8;
+    transform: translateY(-2px);
+}
