@@ -165,3 +165,158 @@ li {
         grid-template-columns: 1fr;
     }
 }
+
+/* =================================
+   OVERALL PAGE DESIGN
+================================= */
+
+/* Page background and typography */
+body {
+    background: #f3f6fa;
+    color: #263445;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Main content container */
+.container {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 40px;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #172b45, #294d70);
+    color: #ffffff;
+    padding: 50px 35px;
+    border: none;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(23, 43, 69, 0.12);
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header .eyebrow {
+    color: #8fc5ff;
+}
+
+header .subtitle {
+    color: #d5e4f2;
+    font-size: 1.15rem;
+}
+
+header .intro {
+    color: #e1eaf3;
+}
+
+header .contact-info {
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #d5e4f2;
+}
+
+header .contact-info a {
+    color: #8fc5ff;
+}
+
+header .contact-info a:hover {
+    color: #ffffff;
+}
+
+/* Technology tags */
+.tech-tags span {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.tech-tags span:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+/* Visitor counter */
+.counter-box {
+    margin-top: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+/* Content sections */
+section {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    border: 1px solid #e5eaf0;
+    box-shadow: 0 3px 12px rgba(30, 50, 70, 0.04);
+}
+
+/* Section headings */
+section h2 {
+    color: #203f60;
+    font-size: 1.45rem;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e8eef5;
+}
+
+/* Project cards */
+.project-card {
+    background: #f9fbfd;
+}
+
+/* General links */
+a {
+    color: #2875b9;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #174b7b;
+    text-decoration: underline;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    header {
+        padding: 35px 20px;
+    }
+
+    header h1 {
+        font-size: 2.1rem;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
